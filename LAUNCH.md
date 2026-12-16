@@ -10,6 +10,13 @@ have to be done before anyone is driven here.
   All three 404 today. Replace them with the real App Store URL once the app
   is live. Nothing else on the page is broken, so this is the one blocker.
 
+- **The paywall's legal links.** `src/features/paywall/plans.ts` still has
+  `TERMS_URL` and `PRIVACY_URL` pointing at aparetti3.github.io/anew-legal.
+  Those pages stay published so the shipped build keeps working, but the next
+  build should point them at https://getanew.app/terms and
+  https://getanew.app/privacy. The App Store description and the privacy
+  policy URL in App Store Connect already use the new addresses.
+
 ## Worth doing
 
 - **The share control.** Both phone mockups leave the Share icon out of the
