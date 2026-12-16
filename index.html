@@ -144,25 +144,28 @@ header .button { min-height: 44px; padding: 10px 16px; font-size: 15px; }
 .screens figure { margin: 0; }
 .screens figcaption { margin-top: 20px; color: var(--text-2); text-align: center; font-size: 15px; }
 .phone.sm { width: 260px; border-width: 8px; border-radius: 40px; background: var(--pb); color: var(--pt); }
-.scr { position: absolute; inset: 0; padding-top: 24px; font-family: var(--sans); }
-.scr .hd { display: flex; align-items: center; gap: 10px; padding: 0 16px 10px; }
-.scr .hd svg { width: 15px; height: 15px; color: var(--pm); flex: none; }
-.scr .hd b { font-size: 15px; font-weight: 600; }
-.scr .sh { font-size: 10px; font-weight: 500; letter-spacing: .08em; text-transform: uppercase; color: var(--pm); padding: 14px 16px 8px; }
-.scr .cards { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; padding: 0 16px; }
-.scr .cards > div { border: 1px solid var(--pd); border-radius: 12px; padding: 12px; display: grid; gap: 8px; font-size: 12px; position: relative; }
-.scr .cards svg { width: 17px; height: 17px; color: var(--pm); }
-.scr .cards .tick { position: absolute; top: 10px; right: 10px; width: 12px; height: 12px; color: var(--pt); }
-.scr .row { display: flex; align-items: center; gap: 10px; padding: 11px 16px; border-top: 1px solid var(--pd); font-size: 12px; }
-.scr .row .tick { margin-left: auto; width: 12px; height: 12px; flex: none; }
-.scr .card { margin: 0 16px; border: 1px solid var(--pd); border-radius: 12px; padding: 13px; }
-.scr .card b { display: block; font-size: 12px; font-weight: 600; }
-.scr .card span { display: block; margin-top: 4px; font-size: 11px; color: var(--pm); }
-.scr .dotrow { display: flex; gap: 7px; padding: 10px 16px 6px; }
-.scr .dotrow i { width: 12px; height: 12px; border-radius: 50%; border: 1px solid var(--pd); }
+.scr { position: absolute; inset: 0; padding-top: 22px; font-family: var(--sans); }
+.scr .lv { padding: 0 16px; height: 26px; display: flex; align-items: center; }
+.scr .lv svg { width: 15px; height: 15px; color: var(--pm); }
+.scr h4 { margin: 0; padding: 0 16px; font-size: 15px; font-weight: 600; line-height: 19px; }
+.scr .sh { font-size: 10px; font-weight: 500; color: var(--pm); padding: 11px 16px 5px; }
+.scr .cards { display: grid; grid-template-columns: 1fr 1fr; gap: 5px; padding: 0 16px; }
+.scr .cards > div { border: 1px solid var(--pd); border-radius: 11px; padding: 13px; display: grid; gap: 6px; font-size: 11px; line-height: 15px; }
+.scr .cards .top { display: flex; align-items: flex-start; justify-content: space-between; }
+.scr .cards svg { width: 16px; height: 16px; color: var(--pt); }
+.scr .tick { width: 11px; height: 11px; color: var(--pt); flex: none; }
+.scr .row { display: flex; align-items: center; padding: 10px 16px; font-size: 11px; }
+.scr .row + .row { border-top: 1px solid var(--pd); }
+.scr .row .tick { margin-left: auto; }
+.scr .card { margin: 0 16px; border: 1px solid var(--pd); border-radius: 11px; padding: 13px; }
+.scr .card b { display: block; font-size: 11px; font-weight: 600; line-height: 15px; }
+.scr .card span { display: block; margin-top: 3px; font-size: 11px; line-height: 15px; color: var(--pm); }
+.scr .dotrow { display: flex; justify-content: space-between; padding: 7px 16px 5px; }
+.scr .dotrow i { width: 11px; height: 11px; border-radius: 50%; border: 1px solid var(--pd); }
 .scr .dotrow i.on { background: var(--pt); border-color: var(--pt); }
-.scr p { margin: 0; padding: 2px 16px; font-size: 12px; }
+.scr p { margin: 0; padding: 1px 16px; font-size: 11px; line-height: 16px; }
 .scr p.mut { color: var(--pm); }
+.phone .person { position: absolute; top: 26px; right: 22px; width: 16px; height: 16px; color: var(--pm, #5F6971); }
 @media (max-width: 860px) {
   .screens { grid-template-columns: 1fr; gap: 56px; }
 }
@@ -295,11 +298,11 @@ footer a:hover { text-decoration: underline; }
           <blockquote>I can choose without being certain.</blockquote>
           <blockquote>Everyone here was new once.</blockquote>
         </div>
+        <svg class="person" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M5 20a7 7 0 0 1 14 0"/></svg>
         <div class="bar" aria-hidden="true">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
           <div class="mid">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.5s-8-4.6-8-10.4A4.4 4.4 0 0 1 12 7.6a4.4 4.4 0 0 1 8 2.5c0 5.8-8 10.4-8 10.4z"/></svg>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7.5 7.5 12 3l4.5 4.5M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg>
           </div>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 0 0 18z" fill="currentColor"/></svg>
         </div>
@@ -384,49 +387,54 @@ footer a:hover { text-decoration: underline; }
         <figure>
           <div class="phone sm" style="--pb:#DDE3E8; --pt:#1E2328; --pm:#5F6971; --pd:#C4CDD5" role="img" aria-label="The Library screen on an iPhone, showing the everyday categories as cards with Calm, Self-worth and Gratitude selected">
             <div class="scr" aria-hidden="true">
-              <div class="hd">
+              <div class="lv">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
-                <b>Library</b>
               </div>
+              <h4>Library</h4>
               <div class="sh">Everyday</div>
               <div class="cards">
                 <div>
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8c2.5-2 4-2 6.5 0s4 2 6.5 0 4-2 6.5 0M2 14c2.5-2 4-2 6.5 0s4 2 6.5 0 4-2 6.5 0"/></svg>
+                  <div class="top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8c2.5-2 4-2 6.5 0s4 2 6.5 0 4-2 6.5 0M2 14c2.5-2 4-2 6.5 0s4 2 6.5 0 4-2 6.5 0"/></svg><svg class="tick" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 6 6L20 6"/></svg></div>
                   Calm
-                  <svg class="tick" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 6 6L20 6"/></svg>
                 </div>
                 <div>
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m3 19 6-10 4 6 2.5-3.5L21 19z"/></svg>
+                  <div class="top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m3 19 6-10 4 6 2.5-3.5L21 19z"/></svg><svg class="tick" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 6 6L20 6"/></svg></div>
                   Confidence
                 </div>
                 <div>
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="2.5"/><path d="M12 7.5V21M5 13a7 7 0 0 0 14 0M4 13h3M17 13h3"/></svg>
+                  <div class="top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="2.5"/><path d="M12 7.5V21M5 13a7 7 0 0 0 14 0M4 13h3M17 13h3"/></svg></div>
                   Self-worth
-                  <svg class="tick" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 6 6L20 6"/></svg>
                 </div>
                 <div>
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21v-8M12 13c0-4 3-7 7-7 0 4-3 7-7 7zM12 15c0-3-2.5-5.5-5.5-5.5 0 3 2.5 5.5 5.5 5.5z"/></svg>
+                  <div class="top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21v-8M12 13c0-4 3-7 7-7 0 4-3 7-7 7zM12 15c0-3-2.5-5.5-5.5-5.5 0 3 2.5 5.5 5.5 5.5z"/></svg></div>
                   Resilience
                 </div>
                 <div>
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5 19 19M19 5l-1.5 1.5M6.5 17.5 5 19"/></svg>
+                  <div class="top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5 19 19M19 5l-1.5 1.5M6.5 17.5 5 19"/></svg><svg class="tick" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 6 6L20 6"/></svg></div>
                   Gratitude
-                  <svg class="tick" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 6 6L20 6"/></svg>
                 </div>
                 <div>
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1"/></svg>
+                  <div class="top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1"/></svg></div>
                   Focus
                 </div>
               </div>
               <div class="sh">Situational</div>
               <div class="cards">
                 <div>
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg>
+                  <div class="top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg></div>
                   Before sleep
                 </div>
                 <div>
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v6M7 7l2 2M17 7l-2 2M2 15h20M5 19h14M8 15a4 4 0 0 1 8 0"/></svg>
+                  <div class="top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v6M7 7l2 2M17 7l-2 2M2 15h20M5 19h14M8 15a4 4 0 0 1 8 0"/></svg></div>
                   Sunday evening
+                </div>
+                <div>
+                  <div class="top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11.5a7.5 7.5 0 0 1-10.6 6.8L4 20l1.7-5.4A7.5 7.5 0 1 1 20 11.5z"/></svg></div>
+                  Before a hard conversation
+                </div>
+                <div>
+                  <div class="top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 14a4.5 4.5 0 0 1 .6-9 6 6 0 0 1 11.2 2A3.5 3.5 0 0 1 18 14zM9 18l-.7 2M12.5 18l-.7 2M16 18l-.7 2"/></svg></div>
+                  After a bad day
                 </div>
               </div>
             </div>
@@ -440,11 +448,11 @@ footer a:hover { text-decoration: underline; }
             <div class="stage" aria-hidden="true">
               <blockquote style="opacity:1; animation:none; color:#EDEFF1">I can let this take as long as it takes.</blockquote>
             </div>
+            <svg class="person" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M5 20a7 7 0 0 1 14 0"/></svg>
             <div class="bar" aria-hidden="true" style="color:#8A9199">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
               <div class="mid">
                 <svg viewBox="0 0 24 24" fill="#EDEFF1" stroke="#EDEFF1" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.5s-8-4.6-8-10.4A4.4 4.4 0 0 1 12 7.6a4.4 4.4 0 0 1 8 2.5c0 5.8-8 10.4-8 10.4z"/></svg>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7.5 7.5 12 3l4.5 4.5M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg>
               </div>
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 0 0 18z" fill="currentColor"/></svg>
             </div>
@@ -455,23 +463,24 @@ footer a:hover { text-decoration: underline; }
         <figure>
           <div class="phone sm" style="--pb:#D6DDD8; --pt:#1E2328; --pm:#5D6862; --pd:#BDC8C0" role="img" aria-label="The Profile screen on an iPhone in the Sage theme, showing a four day streak and the reminder frequency">
             <div class="scr" aria-hidden="true">
-              <div class="hd">
+              <div class="lv">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18 9 12l6-6"/></svg>
-                <b>Profile</b>
               </div>
+              <h4>Profile</h4>
               <div class="card">
                 <b>Manage subscription</b>
                 <span>Change or cancel in your Apple account settings.</span>
               </div>
               <div class="sh">Streak</div>
-              <div class="dotrow"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i></div>
-              <p>Four days in a row.</p>
-              <p class="mut">Your longest is eleven.</p>
+              <div class="dotrow"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i></div>
+              <p>3 days in a row.</p>
+              <p class="mut">Longest: 3 days</p>
               <div class="sh">How often</div>
               <div class="row">Off</div>
+              <div class="row">Once a day</div>
               <div class="row">Twice a day</div>
               <div class="row">Three times a day
-                <svg class="tick" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 6 6L20 6"/></svg>
+                <svg class="tick" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 6 6L20 6"/></svg>
               </div>
               <div class="row">Five times a day</div>
             </div>
